@@ -38,17 +38,7 @@ public class WeatherSteps {
                                 aResponse()
                                         .withStatus(200)
                                         .withHeader("Content-Type", "application/json")
-                                        .withBody(("""
-                                                {
-                                                  "location": {
-                                                    "name": "Moscow",
-                                                    "country": "Russia"
-                                                  },
-                                                  "current": {
-                                                    "temp_c": 25
-                                                  }
-                                                }
-                                                """))
+                                        .withBodyFile("moscow.json")
                         )
         );
         server.stubFor(
@@ -57,17 +47,7 @@ public class WeatherSteps {
                                 aResponse()
                                         .withStatus(200)
                                         .withHeader("Content-Type", "application/json")
-                                        .withBody("""
-                                    {
-                                      "location":{
-                                        "name":"London",
-                                        "country":"United Kingdom"
-                                      },
-                                      "current":{
-                                        "temp_c":18
-                                      }
-                                    }
-                                    """)
+                                        .withBodyFile("london.json")
                         )
         );
         server.stubFor(
@@ -76,17 +56,7 @@ public class WeatherSteps {
                                 aResponse()
                                         .withStatus(200)
                                         .withHeader("Content-Type", "application/json")
-                                        .withBody("""
-                                    {
-                                      "location":{
-                                        "name":"Paris",
-                                        "country":"France"
-                                      },
-                                      "current":{
-                                        "temp_c":22
-                                      }
-                                    }
-                                    """)
+                                        .withBodyFile("paris.json")
                         )
         );
         server.stubFor(
@@ -95,17 +65,7 @@ public class WeatherSteps {
                                 aResponse()
                                         .withStatus(200)
                                         .withHeader("Content-Type", "application/json")
-                                        .withBody("""
-                                    {
-                                      "location":{
-                                        "name":"Berlin",
-                                        "country":"Germany"
-                                      },
-                                      "current":{
-                                        "temp_c":15
-                                      }
-                                    }
-                                    """)
+                                        .withBodyFile("berlin.json")
                         )
         );
     }

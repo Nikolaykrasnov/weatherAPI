@@ -1,0 +1,9 @@
+{
+  "location": {
+    "name": "Berlin",
+    "country": "Germany"
+  },
+  "current": {
+    "temp_c": 15
+  }
+}
